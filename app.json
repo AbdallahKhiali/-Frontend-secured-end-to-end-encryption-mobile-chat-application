@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "Secure Messaging",
+    "slug": "secure-messaging",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "securemessaging",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.example.securemessaging"
+    },
+    "android": {
+      "package": "com.example.securemessaging"
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "extra": {
+      "apiUrl": "http://192.168.0.185:4000",
+      "socketUrl": "http://192.168.0.185:4000"
+    },
+    "plugins": [
+      "expo-secure-store"
+    ]
+  }
+}
